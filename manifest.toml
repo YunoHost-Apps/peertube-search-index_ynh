@@ -7,7 +7,7 @@ name = "PeerTube search-index"
 description.en = "Search engine for PeerTube videos and channels"
 description.fr = "Moteur de recherche de vidéos et chaînes PeerTube"
 
-version = "2026.11.19~ynh1"
+version = "2026.11.25~ynh1"
 
 maintainers = ["yalh76"]
 
@@ -42,17 +42,17 @@ ram.runtime = "2000M"
 
 [resources]
     [resources.sources.main]
-    url = "https://framagit.org/framasoft/peertube/search-index/-/archive/bc7d82ad2b14372d1ca98c8ffa6902bb0ddc6866/search-index-bc7d82ad2b14372d1ca98c8ffa6902bb0ddc6866.tar.bz2"
-    sha256 = "5e1a18064f485d3290acace5f537443ba01016839533f797363bd4bf7c437169"
+    url = "https://framagit.org/framasoft/peertube/search-index/-/archive/948aa4a8657a77f247ab7b253604455e7fb105e9/search-index-948aa4a8657a77f247ab7b253604455e7fb105e9.tar.bz2"
+    sha256 = "e74c7aa90e231b0dadf5a28cb71a73111cfd804db37f9b552dfb8641e83ea06d"
     # Unused because of submodules...
     prefetch = false
     autoupdate.strategy = "latest_gitlab_commit"
 
     [resources.sources.meili]
-    amd64.url = "https://github.com/meilisearch/meilisearch/releases/download/v1.57.0/meilisearch-linux-amd64"
-    amd64.sha256 = "cc5c8825d6effd5295c534fd2fb92f14410eb9a14a88a012805cb239f2dc7969"
-    arm64.url = "https://github.com/meilisearch/meilisearch/releases/download/v1.57.0/meilisearch-linux-aarch64"
-    arm64.sha256 = "0e670a95eda37bf53afb04d495d8647a1a68708b1688f31ac89cbf5851152779"
+    amd64.url = "https://github.com/meilisearch/meilisearch/releases/download/v1.58.0/meilisearch-linux-amd64"
+    amd64.sha256 = "5e217e1694450455dc557c3719a00472e567957e4fbc3bd82de2762ded2155b7"
+    arm64.url = "https://github.com/meilisearch/meilisearch/releases/download/v1.58.0/meilisearch-linux-aarch64"
+    arm64.sha256 = "24851acfd3d97e46448eba05079c2aaefb1771e4baaae2f0281a7b38b7b6392f"
     rename = "meilisearch"
     in_subdir = false
     extract = false
